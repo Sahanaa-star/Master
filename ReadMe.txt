@@ -20,3 +20,10 @@ Proposed Machine Learning Workflow:
 3. Model training
 4. Model evaluation
 5. Chocolate classification
+
+Proposed Technologies:
+- Python for programming
+- Pandas and NumPy for data preprocessing
+- Scikit-learn for machine learning
+- Matplotlib for data visualization
+- Git and GitHub for version control
