@@ -13,3 +13,10 @@ Chocolate Categories:
 
 Version Control: Git is used to track and manage changes
 throughout the project development process.
+
+Proposed Machine Learning Workflow:
+1. Chocolate dataset collection
+2. Data preprocessing
+3. Model training
+4. Model evaluation
+5. Chocolate classification
